@@ -1,0 +1,8 @@
+[07:37:47][PluginLoader][WARNING] Plugins directory not found.
+[07:37:47][ProcessManager][WARNING] Failed to read PIDs: pid-list.txt (No such file or directory)
+[07:37:47][NATTCore][INFO] NATT CORE initialization done
+Version: 1.7.0 
+Configuration path: https://gitlab.com/ap5vs/test-config/soap-web-service-config/-/raw/main/test-config-7.yaml?ref_type=heads
+Configuration loading mode: FROM URL
+[07:37:47][NATTCore][INFO] Working directory path: /mnt/data/soapwork/soap-web-service-main
+[07:37:47][NATTCore][INFO] Start loading of the configuration file ...

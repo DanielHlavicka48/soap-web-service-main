@@ -1,0 +1,468 @@
+[10:31:20][PluginLoader][WARNING] Plugins directory not found.
+[10:31:20][NATTCore][INFO] NATT CORE initialization done
+Version: 1.7.0 
+Configuration path: https://gitlab.com/ap5vs/test-config/soap-web-service-config/-/raw/main/test-config-7.yaml?ref_type=heads
+Configuration loading mode: FROM URL
+[10:31:20][NATTCore][INFO] Working directory path: G:\site\hotovo\soap-web-service-reseni\soap-web-service-main
+[10:31:20][NATTCore][INFO] Start loading of the configuration file ...
+[10:31:21][NetworkIO][INFO] Yaml data has been loaded from network location (https://gitlab.com/ap5vs/test-config/soap-web-service-config/-/raw/main/test-config-7.yaml?ref_type=heads)
+[10:31:21][NATTCore][INFO] Configuration loading done
+[10:31:21][NATTCore][INFO] Start building test structure according to the configuration ...
+[10:31:21][NATTCore][INFO] Test structure ...
+[10:31:21][NATTCore][INFO] Test structure building done
+[10:31:21][NATTCore][INFO] Start test executing ...
+[10:31:21][TestReportGenerator][INFO] Extenet reports generated. Final report will be saved to file: test_report.html
+[10:31:21][NATTCore][INFO] Starts execution on the root keyword  ...
+[10:31:21][MessageBuffer][INFO] Message buffer created for module with name: default
+[10:31:21][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar build/libs/book-web-service-0.1.0.jar
+[10:31:21][ProcessManager][INFO] New PID (16940) added to file
+[10:31:21][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 40000 ms
+[10:31:22][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ''
+[10:31:22][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '  .   ____          _            __ _ _'
+[10:31:22][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ' /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \'
+[10:31:22][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \'
+[10:31:22][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ' \\/  ___)| |_)| | | | | || (_| |  ) ) ) )'
+[10:31:22][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '  '  |____| .__|_| |_|_| |_\__, | / / / /'
+[10:31:22][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ' =========|_|==============|___/=/_/_/_/'
+[10:31:22][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ' :: Spring Boot ::                (v3.2.0)'
+[10:31:22][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ''
+[10:31:22][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:22.701+01:00  INFO 16940 --- [book-web-service] [           main] u.f.s.SOAPBookServiceApplication         : Starting SOAPBookServiceApplication v0.0.1-SNAPSHOT using Java 17.0.21.1 with PID 16940 (G:\site\hotovo\soap-web-service-reseni\soap-web-service-main\build\libs\book-web-service-0.1.0.jar started by Daniel Hlavi�ka in G:\site\hotovo\soap-web-service-reseni\soap-web-service-main)'
+[10:31:22][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:22.710+01:00  INFO 16940 --- [book-web-service] [           main] u.f.s.SOAPBookServiceApplication         : No active profile set, falling back to 1 default profile: "default"'
+[10:31:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:23.513+01:00  INFO 16940 --- [book-web-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode'
+[10:31:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:23.515+01:00  INFO 16940 --- [book-web-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.'
+[10:31:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:23.558+01:00  INFO 16940 --- [book-web-service] [           main] .RepositoryConfigurationExtensionSupport : Spring Data JDBC - Could not safely identify store assignment for repository candidate interface utb.fai.soapservice.Repository.AuthorRepository; If you want this repository to be a JDBC repository, consider annotating your entities with one of these annotations: org.springframework.data.relational.core.mapping.Table.'
+[10:31:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:23.559+01:00  INFO 16940 --- [book-web-service] [           main] .RepositoryConfigurationExtensionSupport : Spring Data JDBC - Could not safely identify store assignment for repository candidate interface utb.fai.soapservice.Repository.BookRepository; If you want this repository to be a JDBC repository, consider annotating your entities with one of these annotations: org.springframework.data.relational.core.mapping.Table.'
+[10:31:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:23.560+01:00  INFO 16940 --- [book-web-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 39 ms. Found 0 JDBC repository interfaces.'
+[10:31:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:23.572+01:00  INFO 16940 --- [book-web-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode'
+[10:31:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:23.573+01:00  INFO 16940 --- [book-web-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.'
+[10:31:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:23.615+01:00  INFO 16940 --- [book-web-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 37 ms. Found 2 JPA repository interfaces.'
+[10:31:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:23.873+01:00  WARN 16940 --- [book-web-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'webServiceConfig' of type [utb.fai.soapservice.WebServiceConfig$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [annotationActionEndpointMapping]? Check the corresponding BeanPostProcessor declaration and its dependencies.'
+[10:31:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:23.873+01:00  WARN 16940 --- [book-web-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ws.config.annotation.DelegatingWsConfiguration' of type [org.springframework.ws.config.annotation.DelegatingWsConfiguration$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [annotationActionEndpointMapping] is declared through a non-static factory method on that class; consider declaring it as static instead.'
+[10:31:23][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:23.911+01:00  INFO 16940 --- [book-web-service] [           main] .w.s.a.s.AnnotationActionEndpointMapping : Supporting [WS-Addressing August 2004, WS-Addressing 1.0]'
+[10:31:24][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:24.303+01:00  INFO 16940 --- [book-web-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)'
+[10:31:24][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:24.303+01:00  INFO 16940 --- [book-web-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]'
+[10:31:24][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:24.303+01:00  INFO 16940 --- [book-web-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]'
+[10:31:24][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:24.373+01:00  INFO 16940 --- [book-web-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext'
+[10:31:24][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:24.375+01:00  INFO 16940 --- [book-web-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1568 ms'
+[10:31:24][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:24.539+01:00  INFO 16940 --- [book-web-service] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]'
+[10:31:24][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:24.604+01:00  INFO 16940 --- [book-web-service] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final'
+[10:31:24][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:24.641+01:00  INFO 16940 --- [book-web-service] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled'
+[10:31:24][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:24.923+01:00  INFO 16940 --- [book-web-service] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer'
+[10:31:24][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:24.955+01:00  INFO 16940 --- [book-web-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...'
+[10:31:26][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:26.504+01:00  INFO 16940 --- [book-web-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@395a573c'
+[10:31:26][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:26.520+01:00  INFO 16940 --- [book-web-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.'
+[10:31:26][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:26.803+01:00  WARN 16940 --- [book-web-service] [           main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)'
+[10:31:27][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:27.545+01:00  INFO 16940 --- [book-web-service] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)'
+[10:31:27][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Hibernate: create table author_persistent (id bigint not null auto_increment, name varchar(255) not null, surname varchar(255) not null, primary key (id)) engine=InnoDB'
+[10:31:28][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Hibernate: create table book_persistent (id bigint not null auto_increment, title varchar(255) not null, author_id bigint not null, primary key (id)) engine=InnoDB'
+[10:31:28][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Hibernate: alter table book_persistent add constraint FKt6l8qtts1li8bxbuf4mpl5nts foreign key (author_id) references author_persistent (id)'
+[10:31:28][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:28.894+01:00  INFO 16940 --- [book-web-service] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default''
+[10:31:29][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:29.362+01:00  WARN 16940 --- [book-web-service] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning'
+[10:31:29][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:29.919+01:00  INFO 16940 --- [book-web-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '''
+[10:31:29][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:29.935+01:00  INFO 16940 --- [book-web-service] [           main] u.f.s.SOAPBookServiceApplication         : Started SOAPBookServiceApplication in 7.779 seconds (process running for 8.33)'
+[10:31:29][WaitUntilKw][INFO] Action triggered from module 'default'
+[10:31:29][NATTContext][INFO] Data has been stored in to the variable 'default-action-msg'. Data value: 2026-12-09T10:31:29.935+01:00  INFO 16940 --- [book-web-service] [           main] u.f.s.SOAPBookServiceApplication         : Started SOAPBookServiceApplication in 7.779 seconds (process running for 8.33)
+[10:31:29][WaitUntilKw][INFO] Action was invoked. Elapsed time: 8354 ms
+[10:31:29][MessageBuffer][INFO] Message buffer created for module with name: soap-tester
+[10:31:30][LocalHostIO][INFO] Text has been loaded from file (request/request_get_author.xml)
+[10:31:30][NATTContext][INFO] Data has been stored in to the variable 'tmp-get-author'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:getAuthorRequest>
+         <lib:authorId>TMP_ID</lib:authorId>
+      </lib:getAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[10:31:30][LocalHostIO][INFO] Text has been loaded from file (request/request_create_author.xml)
+[10:31:30][NATTContext][INFO] Data has been stored in to the variable 'tmp-create-author'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createAuthorRequest>
+         <lib:author>
+            <lib:id>TMP_ID</lib:id>
+            <lib:name>TMP_NAME</lib:name>
+            <lib:surname>TMP_SURNAME</lib:surname>
+         </lib:author>
+      </lib:createAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[10:31:30][LocalHostIO][INFO] Text has been loaded from file (request/request_delete_author.xml)
+[10:31:30][NATTContext][INFO] Data has been stored in to the variable 'tmp-delete-author'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:deleteAuthorRequest>
+         <lib:authorId>TMP_ID</lib:authorId>
+      </lib:deleteAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[10:31:30][LocalHostIO][INFO] Text has been loaded from file (request/request_get_book.xml)
+[10:31:30][NATTContext][INFO] Data has been stored in to the variable 'tmp-get-book'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:getBookRequest>
+         <lib:bookId>TMP_ID</lib:bookId>
+      </lib:getBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[10:31:30][LocalHostIO][INFO] Text has been loaded from file (request/request_create_book.xml)
+[10:31:30][NATTContext][INFO] Data has been stored in to the variable 'tmp-create-book'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createBookRequest>
+         <lib:book>
+            <lib:id>TMP_ID</lib:id>
+            <lib:title>TMP_TITLE</lib:title>
+            <lib:authorID>TMP_AUTHOR_ID</lib:authorID>
+         </lib:book>
+      </lib:createBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[10:31:30][LocalHostIO][INFO] Text has been loaded from file (request/request_update_book.xml)
+[10:31:30][NATTContext][INFO] Data has been stored in to the variable 'tmp-update-book'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:updateBookRequest>
+         <lib:bookId>TMP_ID</lib:bookId>
+         <lib:book>
+            <lib:id>TMP_ID</lib:id>
+            <lib:title>TMP_TITLE</lib:title>
+            <lib:authorID>TMP_AUTHOR_ID</lib:authorID>
+         </lib:book>
+      </lib:updateBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[10:31:30][LocalHostIO][INFO] Text has been loaded from file (request/request_delete_book.xml)
+[10:31:30][NATTContext][INFO] Data has been stored in to the variable 'tmp-delete-book'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:deleteBookRequest>
+         <lib:bookId>TMP_ID</lib:bookId>
+      </lib:deleteBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[10:31:30][TestSuiteKw][INFO] Test case 'Test vytvoření autora' starts executing now
+[10:31:30][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createAuthorRequest>
+         <lib:author>
+            <lib:id>0</lib:id>
+            <lib:name>George</lib:name>
+            <lib:surname>Orwell</lib:surname>
+         </lib:author>
+      </lib:createAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[10:31:30][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[10:31:30][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:30.120+01:00  INFO 16940 --- [book-web-service] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring MessageDispatcherServlet 'messageDispatcherServlet''
+[10:31:30][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:30.120+01:00  INFO 16940 --- [book-web-service] [nio-8080-exec-1] o.s.w.t.http.MessageDispatcherServlet    : Initializing Servlet 'messageDispatcherServlet''
+[10:31:30][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:30.123+01:00  INFO 16940 --- [book-web-service] [nio-8080-exec-1] o.s.ws.soap.saaj.SaajSoapMessageFactory  : Creating SAAJ 1.3 MessageFactory with SOAP 1.1 Protocol'
+[10:31:30][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T10:31:30.138+01:00  INFO 16940 --- [book-web-service] [nio-8080-exec-1] o.s.w.t.http.MessageDispatcherServlet    : Completed initialization in 18 ms'
+[10:31:30][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Hibernate: insert into author_persistent (name,surname) values (?,?)'
+[10:31:31][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: '{"createAuthorResponse":{"author":{"id":"1","name":"George","surname":"Orwell"}}}'
+[10:31:31][NATTContext][INFO] Data has been stored in to the variable 'id'. Data value: 1
+[10:31:31][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:getAuthorRequest>
+         <lib:authorId>1</lib:authorId>
+      </lib:getAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[10:31:31][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[10:31:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Hibernate: select ap1_0.id,ap1_0.name,ap1_0.surname from author_persistent ap1_0 where ap1_0.id=?'
+[10:31:32][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: '{"getAuthorResponse":{"author":{"id":"1","name":"George","surname":"Orwell"}}}'
+[10:31:32][TestSuiteKw][INFO] Test suite 'Testování správy autorů' - Test case 'Test vytvoření autora' passed
+[10:31:32][MessageBuffer][INFO] Message buffer cleared
+[10:31:32][TestSuiteKw][INFO] Test case 'Test vytvoření autora s neplatnými údaji' starts executing now
+[10:31:32][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createAuthorRequest>
+         <lib:author>
+            <lib:id>0</lib:id>
+            <lib:name>Invalid name</lib:name>
+            <lib:surname>Surname</lib:surname>
+         </lib:author>
+      </lib:createAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[10:31:32][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[10:31:33][SOAPTester][WARNING] (soap-tester) HTTP request returned an error status: 500
+[10:31:33][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: 'ERROR: 500'
+[10:31:33][TestSuiteKw][INFO] Test suite 'Testování správy autorů' - Test case 'Test vytvoření autora s neplatnými údaji' passed
+[10:31:33][MessageBuffer][INFO] Message buffer cleared
+[10:31:33][TestSuiteKw][INFO] Test case 'Test odstranění autora' starts executing now
+[10:31:33][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createAuthorRequest>
+         <lib:author>
+            <lib:id>0</lib:id>
+            <lib:name>Ernest</lib:name>
+            <lib:surname>Hemingway</lib:surname>
+         </lib:author>
+      </lib:createAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[10:31:33][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[10:31:34][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Hibernate: insert into author_persistent (name,surname) values (?,?)'
+[10:31:34][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: '{"createAuthorResponse":{"author":{"id":"2","name":"Ernest","surname":"Hemingway"}}}'
+[10:31:34][NATTContext][INFO] Data has been stored in to the variable 'id'. Data value: 2
+[10:31:34][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:deleteAuthorRequest>
+         <lib:authorId>2</lib:authorId>
+      </lib:deleteAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[10:31:34][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[10:31:34][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Hibernate: select ap1_0.id,ap1_0.name,ap1_0.surname from author_persistent ap1_0 where ap1_0.id=?'
+[10:31:34][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Hibernate: select bp1_0.id,bp1_0.author_id,bp1_0.title from book_persistent bp1_0 where bp1_0.author_id=?'
+[10:31:35][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Hibernate: delete from author_persistent where id=?'
+[10:31:35][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: '{"deleteAuthorResponse":{"message":"Author deleted successfully"}}'
+[10:31:35][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:getAuthorRequest>
+         <lib:authorId>2</lib:authorId>
+      </lib:getAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[10:31:35][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[10:31:35][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Hibernate: select ap1_0.id,ap1_0.name,ap1_0.surname from author_persistent ap1_0 where ap1_0.id=?'
+[10:31:36][SOAPTester][WARNING] (soap-tester) HTTP request returned an error status: 500
+[10:31:36][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: 'ERROR: 500'
+[10:31:36][TestSuiteKw][INFO] Test suite 'Testování správy autorů' - Test case 'Test odstranění autora' passed
+[10:31:36][MessageBuffer][INFO] Message buffer cleared
+[10:31:37][MessageBuffer][INFO] Message buffer cleared
+[10:31:37][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createAuthorRequest>
+         <lib:author>
+            <lib:id>0</lib:id>
+            <lib:name>George</lib:name>
+            <lib:surname>Orwell</lib:surname>
+         </lib:author>
+      </lib:createAuthorRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[10:31:37][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[10:31:37][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Hibernate: insert into author_persistent (name,surname) values (?,?)'
+[10:31:37][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: '{"createAuthorResponse":{"author":{"id":"3","name":"George","surname":"Orwell"}}}'
+[10:31:37][NATTContext][INFO] Data has been stored in to the variable 'id-author'. Data value: 3
+[10:31:37][TestSuiteKw][INFO] Test case 'Test vytvoření knihy' starts executing now
+[10:31:37][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createBookRequest>
+         <lib:book>
+            <lib:id>0</lib:id>
+            <lib:title>Animal Farm</lib:title>
+            <lib:authorID>3</lib:authorID>
+         </lib:book>
+      </lib:createBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[10:31:37][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[10:31:37][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Hibernate: select ap1_0.id,ap1_0.name,ap1_0.surname from author_persistent ap1_0 where ap1_0.id=?'
+[10:31:38][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Hibernate: insert into book_persistent (author_id,title) values (?,?)'
+[10:31:38][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: '{"createBookResponse":{"book":{"id":"1","title":"Animal Farm","authorID":"3"}}}'
+[10:31:38][NATTContext][INFO] Data has been stored in to the variable 'id-book'. Data value: 1
+[10:31:38][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:getBookRequest>
+         <lib:bookId>1</lib:bookId>
+      </lib:getBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[10:31:38][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[10:31:38][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Hibernate: select bp1_0.id,bp1_0.author_id,a1_0.id,a1_0.name,a1_0.surname,bp1_0.title from book_persistent bp1_0 join author_persistent a1_0 on a1_0.id=bp1_0.author_id where bp1_0.id=?'
+[10:31:39][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: '{"getBookResponse":{"book":{"id":"1","title":"Animal Farm","authorID":"3"}}}'
+[10:31:39][TestSuiteKw][INFO] Test suite 'Testování správy knih' - Test case 'Test vytvoření knihy' passed
+[10:31:39][MessageBuffer][INFO] Message buffer cleared
+[10:31:39][TestSuiteKw][INFO] Test case 'Test vytvoření knihy s neplatným údajem' starts executing now
+[10:31:39][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createBookRequest>
+         <lib:book>
+            <lib:id>0</lib:id>
+            <lib:title></lib:title>
+            <lib:authorID>3</lib:authorID>
+         </lib:book>
+      </lib:createBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[10:31:39][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[10:31:40][SOAPTester][WARNING] (soap-tester) HTTP request returned an error status: 500
+[10:31:40][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: 'ERROR: 500'
+[10:31:40][TestSuiteKw][INFO] Test suite 'Testování správy knih' - Test case 'Test vytvoření knihy s neplatným údajem' passed
+[10:31:40][MessageBuffer][INFO] Message buffer cleared
+[10:31:41][TestSuiteKw][INFO] Test case 'Test změny dat knihy' starts executing now
+[10:31:41][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createBookRequest>
+         <lib:book>
+            <lib:id>0</lib:id>
+            <lib:title>1984</lib:title>
+            <lib:authorID>3</lib:authorID>
+         </lib:book>
+      </lib:createBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[10:31:41][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[10:31:41][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Hibernate: select ap1_0.id,ap1_0.name,ap1_0.surname from author_persistent ap1_0 where ap1_0.id=?'
+[10:31:41][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Hibernate: insert into book_persistent (author_id,title) values (?,?)'
+[10:31:41][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: '{"createBookResponse":{"book":{"id":"2","title":"1984","authorID":"3"}}}'
+[10:31:41][NATTContext][INFO] Data has been stored in to the variable 'id-book'. Data value: 2
+[10:31:41][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:updateBookRequest>
+         <lib:bookId>2</lib:bookId>
+         <lib:book>
+            <lib:id>2</lib:id>
+            <lib:title>The Road to Wigan Pier</lib:title>
+            <lib:authorID>3</lib:authorID>
+         </lib:book>
+      </lib:updateBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[10:31:41][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[10:31:42][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Hibernate: select bp1_0.id,bp1_0.author_id,a1_0.id,a1_0.name,a1_0.surname,bp1_0.title from book_persistent bp1_0 join author_persistent a1_0 on a1_0.id=bp1_0.author_id where bp1_0.id=?'
+[10:31:42][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Hibernate: update book_persistent set author_id=?,title=? where id=?'
+[10:31:42][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: '{"updateBookResponse":{"book":{"id":"2","title":"The Road to Wigan Pier","authorID":"3"}}}'
+[10:31:42][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:getBookRequest>
+         <lib:bookId>2</lib:bookId>
+      </lib:getBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[10:31:42][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[10:31:42][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Hibernate: select bp1_0.id,bp1_0.author_id,a1_0.id,a1_0.name,a1_0.surname,bp1_0.title from book_persistent bp1_0 join author_persistent a1_0 on a1_0.id=bp1_0.author_id where bp1_0.id=?'
+[10:31:43][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: '{"getBookResponse":{"book":{"id":"2","title":"The Road to Wigan Pier","authorID":"3"}}}'
+[10:31:43][TestSuiteKw][INFO] Test suite 'Testování správy knih' - Test case 'Test změny dat knihy' passed
+[10:31:43][MessageBuffer][INFO] Message buffer cleared
+[10:31:44][TestSuiteKw][INFO] Test case 'Test odstranění knihy' starts executing now
+[10:31:44][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:createBookRequest>
+         <lib:book>
+            <lib:id>0</lib:id>
+            <lib:title>Down and Out in Paris and London</lib:title>
+            <lib:authorID>3</lib:authorID>
+         </lib:book>
+      </lib:createBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[10:31:44][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[10:31:44][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Hibernate: select ap1_0.id,ap1_0.name,ap1_0.surname from author_persistent ap1_0 where ap1_0.id=?'
+[10:31:44][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Hibernate: insert into book_persistent (author_id,title) values (?,?)'
+[10:31:44][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: '{"createBookResponse":{"book":{"id":"3","title":"Down and Out in Paris and London","authorID":"3"}}}'
+[10:31:44][NATTContext][INFO] Data has been stored in to the variable 'id-book'. Data value: 3
+[10:31:44][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:getBookRequest>
+         <lib:bookId>3</lib:bookId>
+      </lib:getBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[10:31:44][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[10:31:45][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Hibernate: select bp1_0.id,bp1_0.author_id,a1_0.id,a1_0.name,a1_0.surname,bp1_0.title from book_persistent bp1_0 join author_persistent a1_0 on a1_0.id=bp1_0.author_id where bp1_0.id=?'
+[10:31:45][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: '{"getBookResponse":{"book":{"id":"3","title":"Down and Out in Paris and London","authorID":"3"}}}'
+[10:31:45][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:deleteBookRequest>
+         <lib:bookId>3</lib:bookId>
+      </lib:deleteBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[10:31:45][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[10:31:45][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Hibernate: select bp1_0.id,bp1_0.author_id,a1_0.id,a1_0.name,a1_0.surname,bp1_0.title from book_persistent bp1_0 join author_persistent a1_0 on a1_0.id=bp1_0.author_id where bp1_0.id=?'
+[10:31:45][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Hibernate: delete from book_persistent where id=?'
+[10:31:46][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: '{"deleteBookResponse":{"message":"Book deleted successfully"}}'
+[10:31:46][NATTContext][INFO] Data has been stored in to the variable 'request'. Data value: <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:lib="http://example.com/book-web-service">
+   <soapenv:Header />
+   <soapenv:Body>
+      <lib:getBookRequest>
+         <lib:bookId>3</lib:bookId>
+      </lib:getBookRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+[10:31:46][SOAPTester][INFO] (soap-tester) Sending a request on URL: http://localhost:8080/ws
+[10:31:46][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Hibernate: select bp1_0.id,bp1_0.author_id,a1_0.id,a1_0.name,a1_0.surname,bp1_0.title from book_persistent bp1_0 join author_persistent a1_0 on a1_0.id=bp1_0.author_id where bp1_0.id=?'
+[10:31:47][SOAPTester][WARNING] (soap-tester) HTTP request returned an error status: 500
+[10:31:47][MessageBuffer][INFO] Message added to buffer [ Mod: soap-tester | Tag:  ] Content: 'ERROR: 500'
+[10:31:47][TestSuiteKw][INFO] Test suite 'Testování správy knih' - Test case 'Test odstranění knihy' passed
+[10:31:47][MessageBuffer][INFO] Message buffer cleared
+[10:31:47][MessageBuffer][INFO] Message buffer cleared
+[10:31:47][MessageBuffer][INFO] Message buffer cleared
+[10:31:47][ExternalProgramRunner][INFO] (default) Termiting external application
+[10:31:47][ProcessManager][INFO] PID (16940) removed from file
+[10:31:47][ProcessManager][INFO] PID (16940) removed from file
+[10:31:47][SOAPTester][INFO] (soap-tester) SOAP tester [soap-tester] terminated
+[10:31:47][NATTCore][INFO] Test executing finished
+[10:31:47][NATTCore][INFO] Start generating test report
+[10:31:48][ExternalProgramRunner][WARNING] (default) External application ends with error: 1
+[10:31:48][TestReportGenerator][INFO] Report saved to file
+[10:31:48][NATTCore][INFO] All test cases passed.
+[10:31:48][NATTCore][INFO] Final score: 11,000000
+[10:31:48][NATTCore][INFO] Testing done. Leaving status: PASSED
